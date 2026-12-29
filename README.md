@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner_ptnmu.png" alt="Banner Aplikasi" width="1000" />
+  <img src="profile/banner_ptnmu.png" alt="Banner Aplikasi" width="1000" />
 </p>
 
 
