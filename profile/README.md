@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner_ptnmu.png" alt="Banner Aplikasi" width="1000" />
+</p>
+
+
 # PTNMu
 
 **Data dan API terbuka untuk PTN di Indonesia.**
